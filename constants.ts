@@ -151,10 +151,10 @@ export const DEFAULT_SCHEDULE = {
 };
 
 export const TRANSFER_BANK_INFO = {
-  bank: "Mi dinero",
-  accountType: "Cuenta Local",
-  accountNumber: "1749453",
-  holder: "Soledad Cedrés",
+  bank: "BROU",
+  accountType: "Caja de ahorro pesos",
+  accountNumber: "110236529-00001",
+  holder: "Victory Gym",
 };
 
 export const BOOKING_POLICY_MESSAGES = {
